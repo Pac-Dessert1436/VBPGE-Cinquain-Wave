@@ -4,7 +4,7 @@
 
 ## Description
 
-This project is a mesmerizing wave visualization implemented with VB.NET, using [@DualBrain](https://github.com/DualBrain)'s `vbPixelGameEngine` library (legacy version), and **.NET 8.0 SDK for backward compatibility**. It creates an authentic Cinquain Wave pattern that flows smoothly across the screen with customizable colors, and **can be customized to fit various display requirements** (see [Customization Tips](#customization-tips)).
+This project is a mesmerizing wave visualization implemented with VB.NET, using [@DualBrain](https://github.com/DualBrain)'s `vbPixelGameEngine` library and **.NET 10.0 SDK**. It creates an authentic Cinquain Wave pattern that flows smoothly across the screen with customizable colors, and **can be customized to fit various display requirements** (see [Customization Tips](#customization-tips)).
 
 ## Features
 
@@ -19,7 +19,8 @@ This project is a mesmerizing wave visualization implemented with VB.NET, using 
 ```
 VBPGE-Cinquain-Wave/
 ├── Program.vb          # Main application code
-├── VBPGE Cinquain Wave.vbproj  # Project configuration
+├── VBPGE Cinquain Wave.vbproj    # Project configuration
+├── VBPGE Cinquain Wave.slnx      # Solution file
 ├── README.md           # This file
 ├── LICENSE             # BSD 3-Clause License
 └── screenshot.png      # Project screenshot
@@ -27,8 +28,8 @@ VBPGE-Cinquain-Wave/
 
 ## Requirements
 
-- [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) or later
-- `vbPixelGameEngine.dll` library included in the project
+- [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) or later
+- `vbPixelGameEngine` package installed in the project via NuGet package manager
 
 ## Installation & Usage
 
@@ -38,7 +39,10 @@ git clone https://github.com/Pac-Dessert1436/VBPGE-Cinquain-Wave.git
 cd VBPGE-Cinquain-Wave
 ```
 
-2. Ensure `vbPixelGameEngine.dll` is in the project directory
+2. Ensure `vbPixelGameEngine` is added as a package reference:
+```bash
+dotnet add package vbPixelGameEngine
+```
 
 3. Build and run the application:
 ```bash
@@ -123,7 +127,7 @@ Key areas for customization:
 ## Dependencies
 
 - **vbPixelGameEngine**: Graphics and game engine library
-- **.NET 8.0**: Runtime environment
+- **.NET 10.0**: Runtime environment
 
 ## Contributing
 
